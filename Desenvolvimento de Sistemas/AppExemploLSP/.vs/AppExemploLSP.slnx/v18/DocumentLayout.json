@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\CEUB\\Desktop\\CEUB\\3_Semestre_CEUB\\Desenvolvimento de Sistemas\\AppExemploLSP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9BC6091B-8EFE-4BBC-AD7A-EBCD24575E25}|AppExemploLSP\\AppExemploLSP.csproj|c:\\users\\ceub\\desktop\\ceub\\3_semestre_ceub\\desenvolvimento de sistemas\\appexemplolsp\\appexemplolsp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BC6091B-8EFE-4BBC-AD7A-EBCD24575E25}|AppExemploLSP\\AppExemploLSP.csproj|solutionrelative:appexemplolsp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\CEUB\\Desktop\\CEUB\\3_Semestre_CEUB\\Desenvolvimento de Sistemas\\AppExemploLSP\\AppExemploLSP\\Program.cs",
+              "RelativeDocumentMoniker": "AppExemploLSP\\Program.cs",
+              "ToolTip": "C:\\Users\\CEUB\\Desktop\\CEUB\\3_Semestre_CEUB\\Desenvolvimento de Sistemas\\AppExemploLSP\\AppExemploLSP\\Program.cs",
+              "RelativeToolTip": "AppExemploLSP\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T00:38:35.33Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

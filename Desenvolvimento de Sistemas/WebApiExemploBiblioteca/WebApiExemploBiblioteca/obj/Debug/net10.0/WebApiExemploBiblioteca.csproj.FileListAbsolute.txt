@@ -1,0 +1,72 @@
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\bin\Debug\net10.0\appsettings.json
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\bin\Debug\net10.0\WebApiExemploBiblioteca.staticwebassets.endpoints.json
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\bin\Debug\net10.0\WebApiExemploBiblioteca.exe
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\bin\Debug\net10.0\WebApiExemploBiblioteca.deps.json
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\bin\Debug\net10.0\WebApiExemploBiblioteca.runtimeconfig.json
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\bin\Debug\net10.0\WebApiExemploBiblioteca.dll
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\bin\Debug\net10.0\WebApiExemploBiblioteca.pdb
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\WebApiExemploBiblioteca.csproj.AssemblyReference.cache
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\WebApiExemploBiblioteca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\WebApiExemploBiblioteca.AssemblyInfoInputs.cache
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\WebApiExemploBiblioteca.AssemblyInfo.cs
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\WebApiExemploBiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\WebApiExemploBiblioteca.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\WebApiExemploBiblioteca.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\WebApiExemploBiblioteca.sourcelink.json
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\scopedcss\bundle\WebApiExemploBiblioteca.styles.css
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\WebApiEx.B610DC87.Up2Date
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\WebApiExemploBiblioteca.dll
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\refint\WebApiExemploBiblioteca.dll
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\WebApiExemploBiblioteca.pdb
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\WebApiExemploBiblioteca.genruntimeconfig.cache
+C:\Users\CEUB\Desktop\CEUB\2_Semestre_CEUB\Programação Orientada a Objetos\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\ref\WebApiExemploBiblioteca.dll
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\WebApiExemploBiblioteca.csproj.AssemblyReference.cache
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\WebApiExemploBiblioteca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\WebApiExemploBiblioteca.AssemblyInfoInputs.cache
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\WebApiExemploBiblioteca.AssemblyInfo.cs
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\WebApiExemploBiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\WebApiExemploBiblioteca.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\WebApiExemploBiblioteca.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\bin\Debug\net10.0\appsettings.json
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\bin\Debug\net10.0\WebApiExemploBiblioteca.staticwebassets.endpoints.json
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\bin\Debug\net10.0\WebApiExemploBiblioteca.exe
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\bin\Debug\net10.0\WebApiExemploBiblioteca.deps.json
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\bin\Debug\net10.0\WebApiExemploBiblioteca.runtimeconfig.json
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\bin\Debug\net10.0\WebApiExemploBiblioteca.dll
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\bin\Debug\net10.0\WebApiExemploBiblioteca.pdb
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\scopedcss\bundle\WebApiExemploBiblioteca.styles.css
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\WebApiEx.B610DC87.Up2Date
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\WebApiExemploBiblioteca.dll
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\refint\WebApiExemploBiblioteca.dll
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\WebApiExemploBiblioteca.pdb
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\WebApiExemploBiblioteca.genruntimeconfig.cache
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\WebApiExemploBiblioteca\WebApiExemploBiblioteca\obj\Debug\net10.0\ref\WebApiExemploBiblioteca.dll

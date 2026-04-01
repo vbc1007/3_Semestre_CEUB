@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\CEUB\\Desktop\\CEUB\\3_Semestre_CEUB\\Desenvolvimento de Sistemas\\AppExemploSRP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DF6B4AEB-0DB8-18AF-2252-DCC27C079335}|AppExemploSRP\\AppExemploSRP.csproj|c:\\users\\ceub\\desktop\\ceub\\3_semestre_ceub\\desenvolvimento de sistemas\\appexemplosrp\\appexemplosrp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF6B4AEB-0DB8-18AF-2252-DCC27C079335}|AppExemploSRP\\AppExemploSRP.csproj|solutionrelative:appexemplosrp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF6B4AEB-0DB8-18AF-2252-DCC27C079335}|AppExemploSRP\\AppExemploSRP.csproj|c:\\users\\ceub\\desktop\\ceub\\3_semestre_ceub\\desenvolvimento de sistemas\\appexemplosrp\\appexemplosrp\\model\\clienteviolacaosrp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF6B4AEB-0DB8-18AF-2252-DCC27C079335}|AppExemploSRP\\AppExemploSRP.csproj|solutionrelative:appexemplosrp\\model\\clienteviolacaosrp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF6B4AEB-0DB8-18AF-2252-DCC27C079335}|AppExemploSRP\\AppExemploSRP.csproj|c:\\users\\ceub\\desktop\\ceub\\3_semestre_ceub\\desenvolvimento de sistemas\\appexemplosrp\\appexemplosrp\\domain\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF6B4AEB-0DB8-18AF-2252-DCC27C079335}|AppExemploSRP\\AppExemploSRP.csproj|solutionrelative:appexemplosrp\\domain\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF6B4AEB-0DB8-18AF-2252-DCC27C079335}|AppExemploSRP\\AppExemploSRP.csproj|c:\\users\\ceub\\desktop\\ceub\\3_semestre_ceub\\desenvolvimento de sistemas\\appexemplosrp\\appexemplosrp\\services\\notificacaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF6B4AEB-0DB8-18AF-2252-DCC27C079335}|AppExemploSRP\\AppExemploSRP.csproj|solutionrelative:appexemplosrp\\services\\notificacaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF6B4AEB-0DB8-18AF-2252-DCC27C079335}|AppExemploSRP\\AppExemploSRP.csproj|c:\\users\\ceub\\desktop\\ceub\\3_semestre_ceub\\desenvolvimento de sistemas\\appexemplosrp\\appexemplosrp\\services\\faturaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF6B4AEB-0DB8-18AF-2252-DCC27C079335}|AppExemploSRP\\AppExemploSRP.csproj|solutionrelative:appexemplosrp\\services\\faturaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF6B4AEB-0DB8-18AF-2252-DCC27C079335}|AppExemploSRP\\AppExemploSRP.csproj|c:\\users\\ceub\\desktop\\ceub\\3_semestre_ceub\\desenvolvimento de sistemas\\appexemplosrp\\appexemplosrp\\services\\clientevalidador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF6B4AEB-0DB8-18AF-2252-DCC27C079335}|AppExemploSRP\\AppExemploSRP.csproj|solutionrelative:appexemplosrp\\services\\clientevalidador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClienteValidador.cs",
+              "DocumentMoniker": "C:\\Users\\CEUB\\Desktop\\CEUB\\3_Semestre_CEUB\\Desenvolvimento de Sistemas\\AppExemploSRP\\AppExemploSRP\\Services\\ClienteValidador.cs",
+              "RelativeDocumentMoniker": "AppExemploSRP\\Services\\ClienteValidador.cs",
+              "ToolTip": "C:\\Users\\CEUB\\Desktop\\CEUB\\3_Semestre_CEUB\\Desenvolvimento de Sistemas\\AppExemploSRP\\AppExemploSRP\\Services\\ClienteValidador.cs",
+              "RelativeToolTip": "AppExemploSRP\\Services\\ClienteValidador.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T00:41:56.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FaturaService.cs",
+              "DocumentMoniker": "C:\\Users\\CEUB\\Desktop\\CEUB\\3_Semestre_CEUB\\Desenvolvimento de Sistemas\\AppExemploSRP\\AppExemploSRP\\Services\\FaturaService.cs",
+              "RelativeDocumentMoniker": "AppExemploSRP\\Services\\FaturaService.cs",
+              "ToolTip": "C:\\Users\\CEUB\\Desktop\\CEUB\\3_Semestre_CEUB\\Desenvolvimento de Sistemas\\AppExemploSRP\\AppExemploSRP\\Services\\FaturaService.cs",
+              "RelativeToolTip": "AppExemploSRP\\Services\\FaturaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T00:41:06.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NotificacaoService.cs",
+              "DocumentMoniker": "C:\\Users\\CEUB\\Desktop\\CEUB\\3_Semestre_CEUB\\Desenvolvimento de Sistemas\\AppExemploSRP\\AppExemploSRP\\Services\\NotificacaoService.cs",
+              "RelativeDocumentMoniker": "AppExemploSRP\\Services\\NotificacaoService.cs",
+              "ToolTip": "C:\\Users\\CEUB\\Desktop\\CEUB\\3_Semestre_CEUB\\Desenvolvimento de Sistemas\\AppExemploSRP\\AppExemploSRP\\Services\\NotificacaoService.cs",
+              "RelativeToolTip": "AppExemploSRP\\Services\\NotificacaoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T00:40:37.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\CEUB\\Desktop\\CEUB\\3_Semestre_CEUB\\Desenvolvimento de Sistemas\\AppExemploSRP\\AppExemploSRP\\Domain\\Cliente.cs",
+              "RelativeDocumentMoniker": "AppExemploSRP\\Domain\\Cliente.cs",
+              "ToolTip": "C:\\Users\\CEUB\\Desktop\\CEUB\\3_Semestre_CEUB\\Desenvolvimento de Sistemas\\AppExemploSRP\\AppExemploSRP\\Domain\\Cliente.cs",
+              "RelativeToolTip": "AppExemploSRP\\Domain\\Cliente.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T00:29:14.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClienteViolacaoSRP.cs",
+              "DocumentMoniker": "C:\\Users\\CEUB\\Desktop\\CEUB\\3_Semestre_CEUB\\Desenvolvimento de Sistemas\\AppExemploSRP\\AppExemploSRP\\Model\\ClienteViolacaoSRP.cs",
+              "RelativeDocumentMoniker": "AppExemploSRP\\Model\\ClienteViolacaoSRP.cs",
+              "ToolTip": "C:\\Users\\CEUB\\Desktop\\CEUB\\3_Semestre_CEUB\\Desenvolvimento de Sistemas\\AppExemploSRP\\AppExemploSRP\\Model\\ClienteViolacaoSRP.cs",
+              "RelativeToolTip": "AppExemploSRP\\Model\\ClienteViolacaoSRP.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T23:11:49.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\CEUB\\Desktop\\CEUB\\3_Semestre_CEUB\\Desenvolvimento de Sistemas\\AppExemploSRP\\AppExemploSRP\\Program.cs",
+              "RelativeDocumentMoniker": "AppExemploSRP\\Program.cs",
+              "ToolTip": "C:\\Users\\CEUB\\Desktop\\CEUB\\3_Semestre_CEUB\\Desenvolvimento de Sistemas\\AppExemploSRP\\AppExemploSRP\\Program.cs",
+              "RelativeToolTip": "AppExemploSRP\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T23:09:52.511Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

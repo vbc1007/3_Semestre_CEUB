@@ -1,0 +1,15 @@
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExercicioOCP\AppExercicioOCP\obj\Debug\net10.0\AppExercicioOCP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExercicioOCP\AppExercicioOCP\obj\Debug\net10.0\AppExercicioOCP.AssemblyInfoInputs.cache
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExercicioOCP\AppExercicioOCP\obj\Debug\net10.0\AppExercicioOCP.AssemblyInfo.cs
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExercicioOCP\AppExercicioOCP\obj\Debug\net10.0\AppExercicioOCP.csproj.CoreCompileInputs.cache
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExercicioOCP\AppExercicioOCP\obj\Debug\net10.0\AppExercicioOCP.sourcelink.json
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExercicioOCP\AppExercicioOCP\bin\Debug\net10.0\AppExercicioOCP.exe
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExercicioOCP\AppExercicioOCP\bin\Debug\net10.0\AppExercicioOCP.deps.json
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExercicioOCP\AppExercicioOCP\bin\Debug\net10.0\AppExercicioOCP.runtimeconfig.json
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExercicioOCP\AppExercicioOCP\bin\Debug\net10.0\AppExercicioOCP.dll
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExercicioOCP\AppExercicioOCP\bin\Debug\net10.0\AppExercicioOCP.pdb
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExercicioOCP\AppExercicioOCP\obj\Debug\net10.0\AppExercicioOCP.dll
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExercicioOCP\AppExercicioOCP\obj\Debug\net10.0\refint\AppExercicioOCP.dll
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExercicioOCP\AppExercicioOCP\obj\Debug\net10.0\AppExercicioOCP.pdb
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExercicioOCP\AppExercicioOCP\obj\Debug\net10.0\AppExercicioOCP.genruntimeconfig.cache
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExercicioOCP\AppExercicioOCP\obj\Debug\net10.0\ref\AppExercicioOCP.dll

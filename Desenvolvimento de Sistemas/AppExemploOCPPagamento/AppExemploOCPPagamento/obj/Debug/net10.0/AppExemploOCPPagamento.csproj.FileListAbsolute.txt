@@ -1,0 +1,15 @@
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploOCPPagamento\AppExemploOCPPagamento\bin\Debug\net10.0\AppExemploOCPPagamento.exe
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploOCPPagamento\AppExemploOCPPagamento\bin\Debug\net10.0\AppExemploOCPPagamento.deps.json
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploOCPPagamento\AppExemploOCPPagamento\bin\Debug\net10.0\AppExemploOCPPagamento.runtimeconfig.json
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploOCPPagamento\AppExemploOCPPagamento\bin\Debug\net10.0\AppExemploOCPPagamento.dll
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploOCPPagamento\AppExemploOCPPagamento\bin\Debug\net10.0\AppExemploOCPPagamento.pdb
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploOCPPagamento\AppExemploOCPPagamento\obj\Debug\net10.0\AppExemploOCPPagamento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploOCPPagamento\AppExemploOCPPagamento\obj\Debug\net10.0\AppExemploOCPPagamento.AssemblyInfoInputs.cache
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploOCPPagamento\AppExemploOCPPagamento\obj\Debug\net10.0\AppExemploOCPPagamento.AssemblyInfo.cs
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploOCPPagamento\AppExemploOCPPagamento\obj\Debug\net10.0\AppExemploOCPPagamento.csproj.CoreCompileInputs.cache
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploOCPPagamento\AppExemploOCPPagamento\obj\Debug\net10.0\AppExemploOCPPagamento.sourcelink.json
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploOCPPagamento\AppExemploOCPPagamento\obj\Debug\net10.0\AppExemploOCPPagamento.dll
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploOCPPagamento\AppExemploOCPPagamento\obj\Debug\net10.0\refint\AppExemploOCPPagamento.dll
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploOCPPagamento\AppExemploOCPPagamento\obj\Debug\net10.0\AppExemploOCPPagamento.pdb
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploOCPPagamento\AppExemploOCPPagamento\obj\Debug\net10.0\AppExemploOCPPagamento.genruntimeconfig.cache
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploOCPPagamento\AppExemploOCPPagamento\obj\Debug\net10.0\ref\AppExemploOCPPagamento.dll

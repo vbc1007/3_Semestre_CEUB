@@ -1,0 +1,14 @@
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploSRP\AppExemploSRP\bin\Debug\net10.0\AppExemploSRP.exe
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploSRP\AppExemploSRP\bin\Debug\net10.0\AppExemploSRP.deps.json
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploSRP\AppExemploSRP\bin\Debug\net10.0\AppExemploSRP.runtimeconfig.json
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploSRP\AppExemploSRP\bin\Debug\net10.0\AppExemploSRP.dll
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploSRP\AppExemploSRP\bin\Debug\net10.0\AppExemploSRP.pdb
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploSRP\AppExemploSRP\obj\Debug\net10.0\AppExemploSRP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploSRP\AppExemploSRP\obj\Debug\net10.0\AppExemploSRP.AssemblyInfoInputs.cache
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploSRP\AppExemploSRP\obj\Debug\net10.0\AppExemploSRP.AssemblyInfo.cs
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploSRP\AppExemploSRP\obj\Debug\net10.0\AppExemploSRP.csproj.CoreCompileInputs.cache
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploSRP\AppExemploSRP\obj\Debug\net10.0\AppExemploSRP.dll
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploSRP\AppExemploSRP\obj\Debug\net10.0\refint\AppExemploSRP.dll
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploSRP\AppExemploSRP\obj\Debug\net10.0\AppExemploSRP.pdb
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploSRP\AppExemploSRP\obj\Debug\net10.0\AppExemploSRP.genruntimeconfig.cache
+C:\Users\CEUB\Desktop\CEUB\3_Semestre_CEUB\Desenvolvimento de Sistemas\AppExemploSRP\AppExemploSRP\obj\Debug\net10.0\ref\AppExemploSRP.dll
